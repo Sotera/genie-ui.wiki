@@ -25,4 +25,5 @@ event_source: string, ex. "sandbox" or "hashtag")
 num_images: num. of images (for heatmap weight)
 num_users: num. of users (for heatmap weight)
 tag: hashtag (tag cloud)
+extra: object, arbitrary data for i.e. network graphs
 ```
