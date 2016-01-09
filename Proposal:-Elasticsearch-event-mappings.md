@@ -4,9 +4,11 @@ To facilitate data imports into genie, event detection systems will create an ES
 
 ### Index name
 
+```
 Form: 1.2.3.4:9200/<source>/event
 
 source should be a genie-specified, unique name
+```
 
 ### Required fields
 
