@@ -16,7 +16,7 @@ source should be a genie-specified, unique name
 id: alphanumeric, globally unique
 post_date: UTC date, format: "date_optional_time" (YYYY-MM-DD) # human-readable date will ease updates for demos
 location: array in form [latitude, longitude] # irregular order is from legacy hashtag source
-eventSource: string, ex. "sandbox" or "hashtag")
+event_source: string, ex. "sandbox" or "hashtag")
 ```
 
 ### Optional fields
