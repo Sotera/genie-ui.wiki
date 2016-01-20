@@ -9,6 +9,42 @@ Form: 1.2.3.4:9200/<source>/event
 
 source should be a genie-specified, unique name
 ```
+### Current (20-JAN-2016) Loopback Config on Branch 28
+
+```
+`{
+  "name": "SandboxEventsSource",
+  "properties": {
+    "eventId": {
+      "type": "string"
+    },
+    "post_date": {
+      "type": "date"
+    },
+    "indexed_date": {
+      "type": "date"
+    },
+    "lat": {
+      "type": "number"
+    },
+    "lng": {
+      "type": "number"
+    },
+    "event_source": {
+      "type": "string"
+    },
+    "num_images": {
+      "type": "number"
+    },
+    "extra": {
+      "type": "object"
+    }
+  },
+  "validations": [],
+  "relations": {},
+  "acls": [],
+  "methods": {}
+}`
 
 ### Required fields
 
