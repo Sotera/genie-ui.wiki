@@ -12,7 +12,7 @@ source should be a genie-specified, unique name
 ### Current (20-JAN-2016) Loopback Config on Branch 28
 
 ```
-`{
+{
   "name": "SandboxEventsSource",
   "properties": {
     "eventId": {
@@ -44,7 +44,8 @@ source should be a genie-specified, unique name
   "relations": {},
   "acls": [],
   "methods": {}
-}`
+}
+```
 
 ### Required fields
 
