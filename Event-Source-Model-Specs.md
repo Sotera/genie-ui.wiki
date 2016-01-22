@@ -66,3 +66,25 @@
   "methods": {}
 }
 ```
+
+## hashtag-events-source.js
+
+```
+{
+  "name": "HashtagEventsSource",
+  "base": "EventsSourceBase",
+  "properties": {
+    "num_posts": {
+      "type": "number"
+    },
+    "hashtag": {
+      "type": "string",
+      "required": true
+    }
+  },
+  "validations": [],
+  "relations": {},
+  "acls": [],
+  "methods": {}
+}
+```
