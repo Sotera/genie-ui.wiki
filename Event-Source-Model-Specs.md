@@ -47,6 +47,7 @@
   "acls": [],
   "methods": {}
 }
+```
 
 ## sandbox-events-source.js
 
@@ -64,3 +65,4 @@
   "acls": [],
   "methods": {}
 }
+```
