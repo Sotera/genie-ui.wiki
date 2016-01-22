@@ -38,7 +38,8 @@
         {
          lat,
          lng,
-         event-ids:[id1,id2,etc.]
+         weight,
+         event-ids:[{event_id: 123, event_source: 'hashtag'}]
         }
       ],
       "required": true
