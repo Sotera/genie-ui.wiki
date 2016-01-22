@@ -1,5 +1,7 @@
 # Base Event Source Model
 
+## events-source-base.js
+
 ```
 {
   "name": "EventsSourceBase",
@@ -38,6 +40,23 @@
     },
     "extra": {
       "type": "object"
+    }
+  },
+  "validations": [],
+  "relations": {},
+  "acls": [],
+  "methods": {}
+}
+
+## sandbox-events-source.js
+
+```
+{
+  "name": "SandboxEventsSource",
+  "base": "EventsSourceBase",
+  "properties": {
+    "num_images": {
+      "type": "number"
     }
   },
   "validations": [],
