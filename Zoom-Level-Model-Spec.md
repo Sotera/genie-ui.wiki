@@ -8,10 +8,10 @@
   "base": "PersistedModel",
   "strict": "throw",
   "indexes": {
-    "zoom-unique": {
+    "zoom_unique": {
       "keys": {
-        "zoom-level": 1,
-        "minutes-ago": 1
+        "zoom_level": 1,
+        "minutes_ago": 1
       },
       "options": {
         "unique": true
@@ -25,11 +25,11 @@
     "Timestamp": {}
   },
   "properties": {
-    "zoom-level": {
+    "zoom_level": {
       "type": "number",
       "required": true
     },
-    "minutes-ago": {
+    "minutes_ago": {
       "type": "number",
       "required": true
     },
@@ -39,23 +39,23 @@
          lat,
          lng,
          weight,
-         event-ids:[{event_id: 123, event_source: 'hashtag'}]
+         events:[{event_id: <some-string>, event_source: 'hashtag'}]
         }
       ],
       "required": true
     },
-    "center-lng": {
+    "center_lng": {
       "type": "number",
       "required": true
     },
-    "center-lat": {
+    "center_lat": {
       "type": "number",
       "required": true
     },
-    "child-id": {
+    "child_id": {
       "type": "string"
     },
-    "cluster-type": {
+    "cluster_type": {
       "type": "string",
       "required": true
     }
