@@ -13,7 +13,7 @@ source should be a genie-specified, unique name
 ### Required fields
 
 ```
-eventId: alphanumeric, globally unique
+event_id: alphanumeric, globally unique
 post_date: UTC date, format: "date_optional_time" (YYYY-MM-DD) # human-readable date will ease updates for demos
 indexed_date: UTC date, format: "date_optional_time" (YYYY-MM-DD) # for stats
 location: array in form [latitude, longitude] # irregular order is from legacy hashtag source
