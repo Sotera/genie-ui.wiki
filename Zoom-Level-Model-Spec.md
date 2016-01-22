@@ -35,7 +35,13 @@
     },
     "clusters": {
       "type": [
-        "object"
+        {
+           "end-date",
+           "zoom-level",
+           [
+             "eventId"
+           ]
+        }
       ],
       "required": true
     },
