@@ -13,7 +13,7 @@
   },
   "properties": {
     "event_id": {
-      "type": "number",
+      "type": "string",
       "required": true
     },
     "event_source": {
