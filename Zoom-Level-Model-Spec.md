@@ -36,11 +36,9 @@
     "clusters": {
       "type": [
         {
-           "end-date",
-           "zoom-level",
-           [
-             "eventId"
-           ]
+         lat,
+         lng,
+         event-ids:[id1,id2,etc.]
         }
       ],
       "required": true
