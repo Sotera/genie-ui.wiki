@@ -6,6 +6,7 @@
 {
   "name": "EventsSourceBase",
   "base": "PersistedModel",
+  "strict": "throw",
   "idInjection": true,
   "options": {
     "validateUpsert": true
@@ -37,9 +38,6 @@
     "lng": {
       "type": "number",
       "required": true
-    },
-    "extra": {
-      "type": "object"
     }
   },
   "validations": [],
