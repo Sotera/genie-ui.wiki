@@ -1,6 +1,6 @@
 # Base Event Source Model
 
-`
+```
 {
   "name": "EventsSourceBase",
   "base": "PersistedModel",
@@ -45,4 +45,3 @@
   "acls": [],
   "methods": {}
 }
-`
