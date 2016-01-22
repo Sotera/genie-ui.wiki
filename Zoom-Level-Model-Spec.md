@@ -33,7 +33,7 @@
       "type": "number",
       "required": true
     },
-    "events": {
+    "clusters": {
       "type": [
         "object"
       ],
