@@ -5,9 +5,9 @@ When in doubt, use a dash:
 
 url: /my-namespace/my-path
 
-files: my-awesome-script
+file: same
 
-dirs: same as files
+dir: same
 ```
 
 ### Data
