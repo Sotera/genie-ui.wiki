@@ -5,9 +5,8 @@ When in doubt, use a dash:
 
 url: /my-namespace/my-path
 
-file: same
+files/dirs: /my-dir/my-file
 
-dir: same
 ```
 
 ### Data
